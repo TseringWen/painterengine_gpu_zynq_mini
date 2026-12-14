@@ -1,0 +1,4 @@
+domain_path: __DOMAIN_PATH__
+app_src_dir: __VITIS_INSTALL__/data/embeddedsw/lib/sw_apps/empty_application
+template: empty_application
+lang: c

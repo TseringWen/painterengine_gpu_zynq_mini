@@ -1,0 +1,32 @@
+# ===== Vivado 生成产物 =====
+vivado/prj/
+vivado/*.cache/
+vivado/*.gen/
+vivado/*.runs/
+vivado/*.hw/
+vivado/*.ip_user_files/
+vivado/*.sim/
+vivado/vivado.jou
+vivado/vivado.log
+vivado/.Xil/
+vivado/.vivado-ai/
+*.backup.jou
+*.backup.log
+
+# ===== Vitis 生成产物 =====
+vitis/*_platform/
+vitis/*_app/
+vitis/build/
+vitis/_ide/
+vitis/.rigel_lopper/
+vitis/.wsdata/
+vitis/.gitignore
+
+# ===== 通用 =====
+*.o
+*.obj
+*.elf
+*.d
+*.map
+*.log
+.DS_Store
